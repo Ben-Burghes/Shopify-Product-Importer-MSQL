@@ -1,0 +1,11 @@
+node_modules/
+.env
+Upload/Test.cjs
+Data/Current_Shopify_Products.csv
+Data/metafield_for_upload.csv
+Data/product_for_upload.csv
+Data/Products_Cleanup.csv
+Data/Shopify_Products.csv
+Errors/log_ProductUpload.csv
+Errors/log_cleanup.csv
+Errors/upload_metafields_log.csv
