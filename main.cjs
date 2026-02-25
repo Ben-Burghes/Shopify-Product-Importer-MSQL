@@ -12,8 +12,7 @@ async function coolIntro() {
     console.clear();
     const introText = [
         "WELCOME TO",
-        "THE BURGHES SHOPIFY PRODUCT IMPORTER",
-        "..... the crowd goes mild ....."
+        "THE BURGHES SHOPIFY PRODUCT IMPORTER"
     ];
     const boxWidth = 60;
 
